@@ -1,1 +1,1 @@
-Welcome to the jwst wiki!
+Welcome to the NIRISS wiki!
