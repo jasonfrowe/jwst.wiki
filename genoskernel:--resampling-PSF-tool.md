@@ -6,7 +6,7 @@ To use **genoskernel** you need to need to first make a directory with the namin
 
   KernelsN
 
-where N is the value of oversampling to use and must be an integer and greater than zero.  For example, to generate a set of Kernels with 4x oversampling we would type,
+where N is the value of oversampling to use and must be an integer and greater than zero.  For example, to generate a set of PSFs with 4x oversampling we would type,
 
   mkdir Kernels4 
 
@@ -14,8 +14,14 @@ The commandline usage for the **genoskernel** tool is
 
   genoskernel N
 
-where N is the value of the oversampling to use.  Thus, to make a set of 4x oversampled Kernels you would type,
+where N is the value of the oversampling to use.  Thus, to make a set of 4x oversampled PSFs you would type,
 
   ../bin/genoskernel 4
 
-The code will then begin to resample the Kernels using a Cubic-Spline.
+The code will then begin to resample the PSFs using a Cubic-Spline and saving the output as a FITS file for each wavelength in the KernelsN directory. 
+
+# Algorithm Details
+
+**genoskernel** uses routines splie2 and splin2 from Numerical Recipes to perform a 2D spline.  This allows easy flexibility for making the output PSFs of arbitrary size.  
+
+ 
