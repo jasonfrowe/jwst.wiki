@@ -4,19 +4,19 @@ The tool **genoskernel** can be used to resample the stock PSFs provided.  If yo
 
 To use **genoskernel** you need to need to first make a directory with the naming convention,
 
-  KernelsN
+  `KernelsN`
 
 where N is the value of oversampling to use and must be an integer and greater than zero.  For example, to generate a set of PSFs with 4x oversampling we would type,
 
-  mkdir Kernels4 
+  `mkdir Kernels4` 
 
 The commandline usage for the **genoskernel** tool is
 
-  genoskernel N
+  `genoskernel N`
 
 where N is the value of the oversampling to use.  Thus, to make a set of 4x oversampled PSFs you would type,
 
-  ../bin/genoskernel 4
+  `../bin/genoskernel 4`
 
 The code will then begin to resample the PSFs using a Cubic-Spline and saving the output as a FITS file for each wavelength in the KernelsN directory. 
 
